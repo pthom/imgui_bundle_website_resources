@@ -4,6 +4,11 @@
 /minard/ https://minard1812.org/ 301
 /minard/* https://minard1812.org/:splat 301
 
+# The speed benchmark's page moved from /python_speed/ to /mandelbench/ (Fri 11 Dec 2026): its links keep working
+/python_speed /mandelbench/ 301
+/python_speed/ /mandelbench/ 301
+/python_speed/* /mandelbench/:splat 301
+
 # The book lives under /doc/, but its page data holds addresses without that base (/api/implot, /api.implot.index.json):
 # its scripts add the base, while Google follows them as they are, and reported them as 404s
 /intro/interactive_manuals.md /doc/intro/interactive-manuals/ 301
